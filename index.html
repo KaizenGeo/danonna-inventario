@@ -259,6 +259,74 @@ header.bar.acq{background:#3D2670}
 .carrow .cq i{font-style:normal;font-size:11px;color:var(--muted);font-weight:700}
 .carrow .cq .ce{display:block;font-size:12px;color:#3B6746;font-weight:800}
 .carrow .cq .ce.no{color:#c9bfae}
+
+/* ============ MENU & PREVENTIVI ============ */
+.bigbtn.menu{background:linear-gradient(135deg,#B8862B,#8C6318)}
+header.bar.menu{background:#8C6318}
+.mnrow{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px 13px;margin:9px 0;box-shadow:var(--shadow)}
+.mnrow .t{display:flex;align-items:flex-start;gap:10px}
+.mnrow .t b{flex:1;font-size:15px;line-height:1.25}
+.mnrow .pz{font-weight:800;color:#6E1F23;font-size:17px;white-space:nowrap}
+.mnrow .pz i{font-style:normal;font-size:11px;color:var(--muted);display:block;text-align:right;font-weight:700}
+.mnrow .sub2{font-size:11.5px;color:var(--muted);font-weight:700;margin-top:4px;line-height:1.45}
+.mnrow .chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:7px}
+.mnchip{font-size:10.5px;font-weight:800;border-radius:20px;padding:3px 9px;letter-spacing:.3px}
+.mnchip.tp{background:#F2E7CF;color:#7A5A12}
+.mnchip.st-BOZZA{background:#EEE9E0;color:#7c6a4d}
+.mnchip.st-INVIATO{background:#DCE9F6;color:#2F5D8C}
+.mnchip.st-CONFERMATO{background:#E2F2D9;color:#3B6746}
+.mnchip.st-ARCHIVIO{background:#F3EFE8;color:#9b8f7e}
+.mnchip.fc{background:#FDECEC;color:#9c3b3b}
+.mnchip.fc.ok{background:#E9F6E0;color:#3f6b1f}
+.mnacts{display:flex;gap:7px;margin-top:10px;flex-wrap:wrap}
+.mnbtn{flex:1;min-width:76px;border:1.5px solid var(--line);background:#fff;color:#6b5c48;border-radius:11px;
+ padding:9px 6px;font-weight:800;font-size:12.5px;font-family:inherit}
+.mnbtn:active{background:#f3ece0}
+.mnbtn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.mnbtn.gold{background:var(--gold);border-color:var(--gold);color:#5A1A1E}
+.mnbtn.del{color:#b23b3b;border-color:#f0d6d6}
+/* editor */
+#menuForm{background:#fff;border-top:3px solid var(--gold);padding:14px 14px 120px}
+.mnf{display:block;margin-bottom:11px}
+.mnf label{font-size:11.5px;color:var(--muted);font-weight:800;display:block;margin-bottom:4px;letter-spacing:.3px}
+.mnf input,.mnf select,.mnf textarea{width:100%;border:1.5px solid var(--line);border-radius:11px;
+ padding:10px 11px;font-size:16px;font-family:inherit;background:#fff;color:var(--ink)}
+.mnf textarea{min-height:76px;resize:vertical;line-height:1.5}
+.mnf input:focus,.mnf select:focus,.mnf textarea:focus{outline:none;border-color:var(--brand);background:#fffdf6}
+.mnf2{display:flex;gap:9px}.mnf2>*{flex:1;min-width:0}
+.mnport{border:1.5px dashed #E3D2A8;border-radius:13px;padding:11px;margin:10px 0;background:#FFFCF4}
+.mnport .ph{display:flex;gap:7px;align-items:center;margin-bottom:8px}
+.mnport .ph input{flex:1}
+.mnport .px{border:none;background:#f3e6e6;color:#b23b3b;border-radius:9px;padding:9px 11px;font-weight:800;font-family:inherit}
+.mnport .pmv{border:1px solid var(--line);background:#fff;color:#8A7F72;border-radius:9px;padding:9px 10px;font-weight:800;font-family:inherit}
+.mnsc{display:flex;align-items:center;gap:7px;font-size:12.5px;color:#7c6a4d;font-weight:700;margin-bottom:7px}
+.mnsc input{width:19px;height:19px}
+/* anteprima a schermo */
+.mnprev{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px 16px;margin:10px 0;box-shadow:var(--shadow)}
+
+/* ============ IL FOGLIO DA STAMPARE ============ */
+#menuPrint{display:none}
+.mnsheet{font-family:Georgia,"Times New Roman",serif;color:#1d1714;text-align:center;
+ max-width:17cm;margin:0 auto;padding:10px 6px}
+.mnsheet .mh{font-weight:700;letter-spacing:7px;font-size:15pt;margin-bottom:2mm}
+.mnsheet .mt{letter-spacing:5px;font-size:11pt;color:#6E1F23;margin-bottom:7mm}
+.mnsheet .mp{margin:5.5mm 0 0}
+.mnsheet .mp .pt{font-style:italic;font-size:11.5pt;color:#8C6318;margin-bottom:1.5mm}
+.mnsheet .mp .pd{font-size:12.5pt;line-height:1.55}
+.mnsheet .mp .op{font-size:9.5pt;color:#8a7f72;font-style:italic;margin:.6mm 0}
+.mnsheet .mbev{margin-top:7mm;border-top:1px solid #d9cdb6;padding-top:4mm}
+.mnsheet .mbev .bt{letter-spacing:5px;font-size:10pt;color:#6E1F23;margin-bottom:2mm}
+.mnsheet .mbev .bd{font-size:11.5pt;line-height:1.5}
+.mnsheet .minc{font-size:10.5pt;color:#5c5249;margin-top:3mm}
+.mnsheet .mnota{font-size:10pt;color:#8a7f72;font-style:italic;margin-top:4mm}
+.mnsheet .mpz{margin-top:7mm;font-size:14pt;font-weight:700;color:#6E1F23}
+.mnsheet .mpz small{display:block;font-size:9pt;font-weight:400;color:#8a7f72;margin-top:1mm}
+@media print{
+  @page{size:A4;margin:18mm}
+  html,body{background:#fff!important}
+  .wrap,.savedchip,.toast{display:none!important}
+  #menuPrint{display:block!important}
+}
 </style>
 </head>
 <body>
@@ -275,6 +343,7 @@ header.bar.acq{background:#3D2670}
    <button class="bigbtn eve" onclick="chooseEventi()"><span class="em">📅</span> EVENTI</button>
    <button class="bigbtn timb" onclick="chooseTimbr()"><span class="em">🕐</span> TIMBRATURE</button>
    <button class="bigbtn acq" onclick="chooseAcquisto()"><span class="em">🛒</span> ORDINE FORNITORE</button>
+   <button class="bigbtn menu" onclick="chooseMenu()"><span class="em">📋</span> MENU &amp; PREVENTIVI</button>
    <div class="credit"><img src="data:image/png;base64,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" alt="KaizenGeo"><span>© KaizenGeo — Tutti i diritti riservati</span></div>
  </section>
 
@@ -471,7 +540,82 @@ header.bar.acq{background:#3D2670}
   </div>
 </section>
 
+<!-- MENU & PREVENTIVI -->
+<section id="menu" class="hidden">
+  <header class="bar menu">
+    <button class="back" onclick="menuIndietro()">←</button>
+    <div class="htitle" id="menuTitolo">MENU &amp; PREVENTIVI<small>archivio · modifica · stampa</small></div>
+  </header>
+  <div class="meta" id="menuMeta">📋 Carico l’archivio…</div>
+
+  <!-- LISTA -->
+  <div id="menuLista">
+    <div class="searchbox">
+      <span class="si">🔎</span>
+      <input id="menuQ" placeholder="Cerca nome, cliente o piatto…" autocomplete="off" oninput="menuRender()">
+      <button class="qx" onclick="menuNuovo()">+ Nuovo</button>
+    </div>
+    <div class="evetabs" id="menuTabs">
+      <button class="evetab on" onclick="menuFiltra('TUTTI',this)">🗃 Tutti</button>
+      <button class="evetab" onclick="menuFiltra('CARNE',this)">🥩 Carne</button>
+      <button class="evetab" onclick="menuFiltra('PESCE',this)">🐟 Pesce</button>
+      <button class="evetab" onclick="menuFiltra('ALTRO',this)">✨ Altro</button>
+    </div>
+    <main id="menuList"></main>
+  </div>
+
+  <!-- EDITOR -->
+  <div id="menuForm" class="hidden">
+    <div class="mnf2">
+      <label class="mnf"><span>NOME DEL MENÙ</span><input id="mfNome" placeholder="es. Menù carne 30 €"></label>
+    </div>
+    <label class="mnf"><span>CLIENTE</span><input id="mfCliente" placeholder="es. Famiglia Anastasi — 70°"></label>
+    <div class="mnf2">
+      <label class="mnf"><span>DATA EVENTO</span><input id="mfData" type="date"></label>
+      <label class="mnf"><span>PERSONE</span><input id="mfPersone" type="number" inputmode="numeric" placeholder="25"></label>
+    </div>
+    <div class="mnf2">
+      <label class="mnf"><span>TIPO</span><select id="mfTipo">
+        <option>CARNE</option><option>PESCE</option><option>MISTO</option>
+        <option>BAMBINI</option><option>SENZA GLUTINE</option><option>PRIVE</option><option>DRINK</option>
+      </select></label>
+      <label class="mnf"><span>STATO</span><select id="mfStato">
+        <option>BOZZA</option><option>INVIATO</option><option>CONFERMATO</option><option>ARCHIVIO</option>
+      </select></label>
+    </div>
+    <div class="mnf2">
+      <label class="mnf"><span>PREZZO € / PERSONA</span><input id="mfPrezzo" type="number" step="0.5" inputmode="decimal" placeholder="30"></label>
+      <label class="mnf"><span>FOOD COST € / PERSONA</span><input id="mfFc" type="number" step="0.01" inputmode="decimal" placeholder="7,48" oninput="menuFcMostra()"></label>
+    </div>
+    <div id="mfFcOut" class="mnsc" style="margin:-4px 0 12px"></div>
+
+    <div id="mfPortate"></div>
+    <button class="mnbtn gold" style="width:100%;margin:4px 0 14px" onclick="menuAddPortata()">+ Aggiungi portata</button>
+
+    <label class="mnf"><span>BEVERAGE</span><textarea id="mfBev" placeholder="Negroamaro del Salento — Cantine Feudo Federico&#10;1 bottiglia ogni 4 persone"></textarea></label>
+    <label class="mnf"><span>INCLUSI</span><input id="mfInclusi" placeholder="Acqua, caffè e coperto inclusi"></label>
+    <label class="mnf"><span>NOTA IN FONDO AL MENÙ</span><input id="mfNota" placeholder="es. La torta di compleanno chiude il pranzo"></label>
+
+    <div class="mnacts">
+      <button class="mnbtn pri" onclick="menuSalva()">💾 Salva</button>
+      <button class="mnbtn" onclick="menuAnteprima()">👁 Anteprima</button>
+    </div>
+    <div class="mnacts">
+      <button class="mnbtn gold" onclick="menuStampa()">🖨 Stampa / PDF</button>
+      <button class="mnbtn" onclick="menuWord()">📄 Word</button>
+      <button class="mnbtn" onclick="menuCondividi()">📤 Invia</button>
+    </div>
+    <div class="mnacts">
+      <button class="mnbtn del" onclick="menuElimina()">🗑 Elimina</button>
+      <button class="mnbtn" onclick="menuIndietro()">← Chiudi</button>
+    </div>
+    <div id="mfPrev"></div>
+  </div>
+</section>
+
 </div>
+
+<div id="menuPrint"></div>
 
 <div class="savedchip" id="chip">Salvato ✓</div>
 <div class="toast" id="toast"></div>
@@ -500,7 +644,7 @@ function slug(s){return String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowe
 function chooseRep(r){rep=r;askPin({titolo:DATA[r].titolo,pin:DATA[r].pin,ok:openApp})}
 function askPin(ctx){pinCtx=ctx;pinBuf="";el('pinTitle').textContent=ctx.titolo;el('pinErr').textContent='';updDots();show('pin')}
 function goHome(){ if(channel&&sb){try{sb.removeChannel(channel)}catch(e){}} channel=null; mode=null; rep=null; pinCtx=null; show('home') }
-function show(id){for(const s of ['home','pin','app','eventi','timb','acquisto'])el(s).classList.add('hidden');el(id).classList.remove('hidden');window.scrollTo(0,0)}
+function show(id){for(const s of ['home','pin','app','eventi','timb','acquisto','menu'])el(s).classList.add('hidden');el(id).classList.remove('hidden');window.scrollTo(0,0)}
 
 /* ---- PIN ---- */
 function updDots(){document.querySelectorAll('.pindot').forEach((d,i)=>d.classList.toggle('on',i<pinBuf.length))}
@@ -514,6 +658,11 @@ function setOnline(b){ online=b; const s=el('syncbar'); if(!s)return;
   if(mode==='eventi' && eveNoTable){
     s.className='demo warn';
     s.textContent='⏳ Calendario eventi non ancora attivo sul cloud — restano su questo telefono';
+    return;
+  }
+  if(mode==='menu' && mnNoTable){
+    s.className='demo warn';
+    s.textContent='⏳ Archivio menu non ancora attivo sul cloud — lancia SQL_TABELLA_MENU.sql su Supabase';
     return;
   }
   s.className='demo '+(b?'ok':'off');
@@ -1364,6 +1513,316 @@ async function acqInvia(){
 
   el('acqConfMsg').textContent=dataOrdine+' '+oraOrdine+' — '+items.length+' prodott'+(items.length===1?'o':'i');
   acqStato('conf');
+}
+
+/* ============================================================
+   MENU & PREVENTIVI
+   Un menu e' una lista di portate + un vino + un prezzo.
+   Si modifica, si stampa, si salva in PDF o in Word, si manda.
+   Stessa regola delle altre sezioni: se il cloud non c'e',
+   si lavora lo stesso e si sincronizza appena torna la rete.
+   ============================================================ */
+const PIN_MENU = "7070";
+let mnRows=[], mnDraft=null, mnFiltro='TUTTI', mnNoTable=false;
+
+function chooseMenu(){ rep=null; askPin({titolo:'MENU & PREVENTIVI', pin:PIN_MENU, ok:openMenu}); }
+
+async function openMenu(){
+  mode='menu'; show('menu'); menuMostraLista();
+  mnRows = mnCacheLoad();
+  menuRender();
+  if(!sb){ setOnline(false); return; }
+  try{
+    const {data,error} = await sb.from('menu_eventi').select('*');
+    if(error) throw error;
+    mnNoTable=false; mnRows = data||[]; mnCacheSave(mnRows); setOnline(true);
+    await mnSvuotaCoda();
+    menuRender();
+  }catch(e){
+    /* tabella non ancora creata != rete giu' */
+    if(String(e && e.message||'').match(/menu_eventi|schema cache|does not exist/i)) mnNoTable=true;
+    setOnline(false);
+  }
+}
+
+function mnCacheSave(r){ try{ localStorage.setItem('dn_menu_cache', JSON.stringify(r)); }catch(e){} }
+function mnCacheLoad(){ try{ return JSON.parse(localStorage.getItem('dn_menu_cache'))||[]; }catch(e){ return []; } }
+function mnPenLoad(){ try{ return JSON.parse(localStorage.getItem('dn_menu_pending'))||{}; }catch(e){ return {}; } }
+function mnPenSave(o){ try{ localStorage.setItem('dn_menu_pending', JSON.stringify(o)); }catch(e){} }
+function mnQueue(r){ const q=mnPenLoad(); q[r.id]=r; mnPenSave(q); setOnline(false); }
+async function mnSvuotaCoda(){
+  const q=mnPenLoad(); const ids=Object.keys(q); if(!ids.length||!sb) return;
+  for(const id of ids){
+    try{ const {error}=await sb.from('menu_eventi').upsert(q[id],{onConflict:'id'}); if(error) throw error; delete q[id]; }
+    catch(e){ break; }
+  }
+  mnPenSave(q);
+}
+
+function menuMostraLista(){ el('menuLista').classList.remove('hidden'); el('menuForm').classList.add('hidden');
+  el('menuTitolo').innerHTML='MENU &amp; PREVENTIVI<small>archivio · modifica · stampa</small>'; }
+function menuIndietro(){ if(!el('menuForm').classList.contains('hidden')){ mnDraft=null; menuMostraLista(); menuRender(); } else goHome(); }
+function menuFiltra(f,b){ mnFiltro=f; document.querySelectorAll('#menuTabs .evetab').forEach(x=>x.classList.remove('on')); if(b)b.classList.add('on'); menuRender(); }
+
+function mnTesto(m){
+  let s=[m.nome,m.cliente,m.beverage,m.nota].join(' ');
+  (m.portate||[]).forEach(function(p){ s+=' '+p.titolo+' '+(p.piatti||[]).join(' '); });
+  return s.toLowerCase();
+}
+function mnEuro(n){ return Number(n).toLocaleString('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+function mnNetto(prezzo){ return Number(prezzo)/1.10; }           /* IVA ristorazione 10% */
+function mnFcPerc(m){
+  if(!m.prezzo || !m.food_cost) return null;
+  return (Number(m.food_cost)/mnNetto(m.prezzo))*100;
+}
+
+function menuRender(){
+  const box=el('menuList'); if(!box) return;
+  const q=(el('menuQ').value||'').trim().toLowerCase();
+  let rows=mnRows.slice();
+  if(mnFiltro==='CARNE') rows=rows.filter(r=>r.tipo==='CARNE');
+  else if(mnFiltro==='PESCE') rows=rows.filter(r=>r.tipo==='PESCE');
+  else if(mnFiltro==='ALTRO') rows=rows.filter(r=>['CARNE','PESCE'].indexOf(r.tipo)<0);
+  if(q) rows=rows.filter(r=>mnTesto(r).indexOf(q)>=0);
+  rows.sort(function(a,b){
+    const da=String(a.data_evento||''), db=String(b.data_evento||'');
+    if(da&&db&&da!==db) return db.localeCompare(da);
+    if(da&&!db) return -1; if(db&&!da) return 1;
+    return Number(a.prezzo||0)-Number(b.prezzo||0);
+  });
+
+  el('menuMeta').textContent = mnNoTable
+    ? '⏳ Archivio non ancora attivo sul cloud — i menu restano su questo telefono'
+    : '📋 ' + mnRows.length + ' menu in archivio · ne vedi ' + rows.length;
+
+  if(!rows.length){ box.innerHTML='<div class="mnrow" style="text-align:center;color:#8A7F72">Nessun menu.<br><b>+ Nuovo</b> per crearne uno.</div>'; return; }
+
+  box.innerHTML = rows.map(function(m){
+    const np=(m.portate||[]).reduce(function(a,p){return a+(p.piatti||[]).length;},0);
+    const fc=mnFcPerc(m);
+    let chips='<span class="mnchip tp">'+esc(m.tipo||'MISTO')+'</span>'
+            + '<span class="mnchip st-'+esc(m.stato||'ARCHIVIO')+'">'+esc(m.stato||'ARCHIVIO')+'</span>';
+    if(fc!==null) chips+='<span class="mnchip fc'+(fc<=25?' ok':'')+'">FC '+fc.toFixed(1).replace('.',',')+'%</span>';
+    const sub=[m.cliente?esc(m.cliente):'', m.data_evento?eveGiornoLungo(m.data_evento):'',
+               (m.portate||[]).length+' portate · '+np+' piatti'].filter(Boolean).join(' · ');
+    return '<div class="mnrow">'
+      +'<div class="t"><b>'+esc(m.nome||'(senza nome)')+'</b>'
+      +(m.prezzo?'<span class="pz">'+mnEuro(m.prezzo)+' €<i>a persona</i></span>':'')+'</div>'
+      +'<div class="sub2">'+sub+'</div>'
+      +'<div class="chips">'+chips+'</div>'
+      +'<div class="mnacts">'
+      +'<button class="mnbtn pri" onclick="menuApri(\''+esc(m.id)+'\')">✏️ Apri</button>'
+      +'<button class="mnbtn" onclick="menuDuplica(\''+esc(m.id)+'\')">⧉ Duplica</button>'
+      +'<button class="mnbtn gold" onclick="menuApri(\''+esc(m.id)+'\',true)">🖨 Stampa</button>'
+      +'</div></div>';
+  }).join('');
+}
+
+/* ---- editor ---- */
+function mnVuoto(){
+  return {id:'menu-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6),
+    nome:'', cliente:'', data_evento:null, tipo:'CARNE', prezzo:null, persone:null,
+    portate:[{titolo:'Antipasto',scelta:false,piatti:['']},
+             {titolo:'Prima portata',scelta:true,piatti:['','']},
+             {titolo:'Seconda portata',scelta:true,piatti:['','']},
+             {titolo:'Contorno',scelta:false,piatti:['']}],
+    beverage:'', inclusi:'Acqua, caffè e coperto inclusi', nota:'', food_cost:null, stato:'BOZZA'};
+}
+function menuNuovo(){ mnDraft=mnVuoto(); mnApriForm(); }
+function menuApri(id,stampaSubito){
+  const m=mnRows.filter(x=>x.id===id)[0]; if(!m) return;
+  mnDraft=JSON.parse(JSON.stringify(m));
+  if(!Array.isArray(mnDraft.portate)) mnDraft.portate=[];
+  mnApriForm();
+  if(stampaSubito) setTimeout(menuStampa,250);
+}
+function menuDuplica(id){
+  const m=mnRows.filter(x=>x.id===id)[0]; if(!m) return;
+  mnDraft=JSON.parse(JSON.stringify(m));
+  mnDraft.id='menu-'+Date.now().toString(36)+Math.random().toString(36).slice(2,6);
+  mnDraft.nome=(m.nome||'')+' (copia)'; mnDraft.stato='BOZZA';
+  mnDraft.cliente=''; mnDraft.data_evento=null; mnDraft.food_cost=null;
+  mnApriForm(); toast('Copia creata — cambia quello che serve');
+}
+function mnApriForm(){
+  const d=mnDraft;
+  el('menuLista').classList.add('hidden'); el('menuForm').classList.remove('hidden');
+  el('menuTitolo').innerHTML='MODIFICA MENÙ<small>'+esc(d.nome||'nuovo')+'</small>';
+  el('mfNome').value=d.nome||''; el('mfCliente').value=d.cliente||'';
+  el('mfData').value=d.data_evento||''; el('mfPersone').value=d.persone||'';
+  el('mfTipo').value=d.tipo||'CARNE'; el('mfStato').value=d.stato||'BOZZA';
+  el('mfPrezzo').value=d.prezzo||''; el('mfFc').value=d.food_cost||'';
+  el('mfBev').value=d.beverage||''; el('mfInclusi').value=d.inclusi||''; el('mfNota').value=d.nota||'';
+  el('mfPrev').innerHTML='';
+  mnPortateRender(); menuFcMostra(); window.scrollTo(0,0);
+}
+function mnPortateRender(){
+  el('mfPortate').innerHTML = (mnDraft.portate||[]).map(function(p,i){
+    return '<div class="mnport">'
+      +'<div class="ph">'
+      +'<input value="'+esc(p.titolo||'')+'" placeholder="es. Prima portata" oninput="mnSetTit('+i+',this.value)">'
+      +'<button class="pmv" onclick="mnMuovi('+i+',-1)">↑</button>'
+      +'<button class="pmv" onclick="mnMuovi('+i+',1)">↓</button>'
+      +'<button class="px" onclick="mnDelPortata('+i+')">✕</button>'
+      +'</div>'
+      +'<label class="mnsc"><input type="checkbox" '+(p.scelta?'checked':'')+' onchange="mnSetScelta('+i+',this.checked)"> a scelta tra</label>'
+      +'<textarea placeholder="un piatto per riga" oninput="mnSetPiatti('+i+',this.value)">'+esc((p.piatti||[]).join('\n'))+'</textarea>'
+      +'</div>';
+  }).join('');
+}
+function mnSetTit(i,v){ mnDraft.portate[i].titolo=v; }
+function mnSetScelta(i,v){ mnDraft.portate[i].scelta=v; }
+function mnSetPiatti(i,v){ mnDraft.portate[i].piatti=v.split('\n').map(s=>s.trim()).filter(Boolean); }
+function mnDelPortata(i){ mnDraft.portate.splice(i,1); mnPortateRender(); }
+function mnMuovi(i,d){ const t=i+d; if(t<0||t>=mnDraft.portate.length) return;
+  const a=mnDraft.portate; const x=a[i]; a[i]=a[t]; a[t]=x; mnPortateRender(); }
+function menuAddPortata(){ mnDraft.portate.push({titolo:'',scelta:false,piatti:['']}); mnPortateRender(); }
+
+function menuFcMostra(){
+  const pz=Number(el('mfPrezzo').value||0), fc=Number(el('mfFc').value||0);
+  const box=el('mfFcOut');
+  if(!pz||!fc){ box.innerHTML=''; return; }
+  const netto=pz/1.10, perc=(fc/netto)*100;
+  const ok = perc<=25;
+  box.innerHTML='<span style="color:'+(ok?'#3f6b1f':'#9c3b3b')+'">'
+    +'Netto '+mnEuro(netto)+' € · food cost <b>'+perc.toFixed(1).replace('.',',')+'%</b> '
+    +(ok?'✅ sotto la media reale di casa (25,1%)':'⚠️ sopra la media reale di casa (25,1%)')+'</span>';
+}
+
+function mnLeggiForm(){
+  const d=mnDraft;
+  d.nome=(el('mfNome').value||'').trim(); d.cliente=(el('mfCliente').value||'').trim()||null;
+  d.data_evento=el('mfData').value||null;
+  d.persone=el('mfPersone').value?Number(el('mfPersone').value):null;
+  d.tipo=el('mfTipo').value; d.stato=el('mfStato').value;
+  d.prezzo=el('mfPrezzo').value?Number(el('mfPrezzo').value):null;
+  d.food_cost=el('mfFc').value?Number(el('mfFc').value):null;
+  d.beverage=(el('mfBev').value||'').trim()||null;
+  d.inclusi=(el('mfInclusi').value||'').trim()||null;
+  d.nota=(el('mfNota').value||'').trim()||null;
+  d.portate=(d.portate||[]).filter(p=>(p.titolo||'').trim()||(p.piatti||[]).length);
+  return d;
+}
+
+async function menuSalva(){
+  const d=mnLeggiForm();
+  if(!d.nome){ toast('Dai un nome al menù'); el('mfNome').focus(); return; }
+  const row={id:d.id,nome:d.nome,cliente:d.cliente,data_evento:d.data_evento,tipo:d.tipo,
+    prezzo:d.prezzo,persone:d.persone,portate:d.portate,beverage:d.beverage,inclusi:d.inclusi,
+    nota:d.nota,food_cost:d.food_cost,stato:d.stato,origine:d.origine||null,
+    creato_da:d.creato_da||null,creato_il:d.creato_il||new Date().toISOString()};
+  mnRows=mnRows.filter(x=>x.id!==row.id); mnRows.push(row); mnCacheSave(mnRows);
+  flashChip(); menuMostraLista(); menuRender();
+  if(!sb){ mnQueue(row); return; }
+  try{ const {error}=await sb.from('menu_eventi').upsert(row,{onConflict:'id'}); if(error) throw error;
+       mnNoTable=false; setOnline(true); }
+  catch(e){ mnQueue(row); }
+}
+
+async function menuElimina(){
+  if(!mnDraft) return;
+  if(!confirm('Tolgo «'+(mnDraft.nome||'questo menù')+'» dall’archivio?')) return;
+  const id=mnDraft.id;
+  mnRows=mnRows.filter(x=>x.id!==id); mnCacheSave(mnRows);
+  const q=mnPenLoad(); if(q[id]){ delete q[id]; mnPenSave(q); }
+  mnDraft=null; menuMostraLista(); menuRender();
+  if(!sb) return;
+  try{ await sb.from('menu_eventi').delete().eq('id',id); setOnline(true); }catch(e){ setOnline(false); }
+}
+
+/* ---- il foglio: una sola funzione, usata da anteprima, stampa, Word e invio ---- */
+function mnSheetHTML(m){
+  let h='<div class="mnsheet">';
+  h+='<div class="mh">M E N &Ugrave;</div>';
+  if(m.tipo&&['CARNE','PESCE'].indexOf(m.tipo)>=0) h+='<div class="mt">'+m.tipo.split('').join(' ')+'</div>';
+  (m.portate||[]).forEach(function(p){
+    const pt=(p.piatti||[]).filter(Boolean); if(!pt.length&&!(p.titolo||'').trim()) return;
+    h+='<div class="mp"><div class="pt">'+esc(p.titolo||'')+(p.scelta?' (a scelta)':'')+'</div>';
+    pt.forEach(function(d,i){
+      if(i) h+='<div class="op">oppure</div>';
+      h+='<div class="pd">'+esc(d)+'</div>';
+    });
+    h+='</div>';
+  });
+  if(m.beverage){
+    h+='<div class="mbev"><div class="bt">B E V E R A G E</div><div class="bd">'
+      +esc(m.beverage).replace(/\n/g,'<br>')+'</div>';
+    if(m.inclusi) h+='<div class="minc">'+esc(m.inclusi)+'</div>';
+    h+='</div>';
+  } else if(m.inclusi){ h+='<div class="minc" style="margin-top:6mm">'+esc(m.inclusi)+'</div>'; }
+  if(m.nota) h+='<div class="mnota">'+esc(m.nota)+'</div>';
+  if(m.prezzo) h+='<div class="mpz">Prezzo esclusivo: '+mnEuro(m.prezzo)+' Euro'
+    +'<small>(il prezzo si intende a persona, IVA inclusa)</small></div>';
+  h+='</div>';
+  return h;
+}
+function menuAnteprima(){
+  const m=mnLeggiForm();
+  el('mfPrev').innerHTML='<div class="mnprev">'+mnSheetHTML(m)+'</div>';
+  el('mfPrev').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function menuStampa(){
+  const m=mnLeggiForm();
+  el('menuPrint').innerHTML=mnSheetHTML(m);
+  setTimeout(function(){ window.print(); },120);
+}
+
+/* Word: un .doc che si apre e si modifica in Word. Lo stile va in linea,
+   perche' Word non legge un foglio di stile esterno. */
+function mnStileWord(){
+  return '@page{size:A4;margin:2cm}'
+    +'body{font-family:Georgia,"Times New Roman",serif;color:#1d1714;text-align:center}'
+    +'.mh{font-weight:bold;letter-spacing:7px;font-size:15pt}'
+    +'.mt{letter-spacing:5px;font-size:11pt;color:#6E1F23}'
+    +'.pt{font-style:italic;font-size:11.5pt;color:#8C6318}'
+    +'.pd{font-size:12.5pt}'
+    +'.op{font-size:9.5pt;color:#8a7f72;font-style:italic}'
+    +'.bt{letter-spacing:5px;font-size:10pt;color:#6E1F23}'
+    +'.bd{font-size:11.5pt}.minc{font-size:10.5pt;color:#5c5249}'
+    +'.mnota{font-size:10pt;color:#8a7f72;font-style:italic}'
+    +'.mpz{font-size:14pt;font-weight:bold;color:#6E1F23}'
+    +'.mpz small{display:block;font-size:9pt;font-weight:normal;color:#8a7f72}';
+}
+function menuWord(){
+  const m=mnLeggiForm();
+  const doc='﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" '
+    +'xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">'
+    +'<head><meta charset="utf-8"><title>'+esc(m.nome||'Menù')+'</title>'
+    +'<style>'+mnStileWord()+'</style></head><body>'+mnSheetHTML(m)+'</body></html>';
+  const nome=(m.nome||'menu').replace(/[^\w\s\-àèéìòùÀÈÉÌÒÙ]/g,'').trim().replace(/\s+/g,'_');
+  const blob=new Blob([doc],{type:'application/msword'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download=nome+'.doc';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },800);
+  toast('Scaricato — si apre in Word');
+}
+
+/* Invio: il testo del menu, pronto per WhatsApp o mail. */
+function mnTestoPiano(m){
+  let r=[]; r.push((m.nome||'Menù').toUpperCase());
+  if(m.cliente) r.push(m.cliente);
+  r.push('');
+  (m.portate||[]).forEach(function(p){
+    const pt=(p.piatti||[]).filter(Boolean); if(!pt.length) return;
+    r.push((p.titolo||'')+(p.scelta?' (a scelta)':''));
+    pt.forEach(function(d){ r.push('— '+d); });
+    r.push('');
+  });
+  if(m.beverage){ r.push('BEVERAGE'); r.push(m.beverage); }
+  if(m.inclusi) r.push(m.inclusi);
+  if(m.nota){ r.push(''); r.push(m.nota); }
+  if(m.prezzo){ r.push(''); r.push('Prezzo esclusivo: '+mnEuro(m.prezzo)+' Euro');
+                r.push('(il prezzo si intende a persona, IVA inclusa)'); }
+  return r.join('\n');
+}
+async function menuCondividi(){
+  const m=mnLeggiForm(); const t=mnTestoPiano(m);
+  if(navigator.share){
+    try{ await navigator.share({title:m.nome||'Menù Da Nonna', text:t}); return; }catch(e){ if(e&&e.name==='AbortError') return; }
+  }
+  try{ await navigator.clipboard.writeText(t); toast('Menù copiato — incollalo dove vuoi'); }
+  catch(e){ toast('Copia non riuscita'); }
 }
 </script>
 </body>
