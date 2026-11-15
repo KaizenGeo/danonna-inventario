@@ -1522,7 +1522,9 @@ async function acqInvia(){
    Stessa regola delle altre sezioni: se il cloud non c'e',
    si lavora lo stesso e si sincronizza appena torna la rete.
    ============================================================ */
-const PIN_MENU = "7070";
+/* 6368 = M-E-N-U sui tasti del telefono. Diverso da EVENTI (7070)
+   e da tutti i PIN dei dipendenti. */
+const PIN_MENU = "6368";
 let mnRows=[], mnDraft=null, mnFiltro='TUTTI', mnNoTable=false;
 
 function chooseMenu(){ rep=null; askPin({titolo:'MENU & PREVENTIVI', pin:PIN_MENU, ok:openMenu}); }
