@@ -1802,7 +1802,44 @@ function menuWord(){
   const doc='﻿<html xmlns:o="urn:schemas-microsoft-com:office:office" '
     +'xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">'
     +'<head><meta charset="utf-8"><title>'+esc(m.nome||'Menù')+'</title>'
-    +'<style>'+mnStileWord()+'</style></head><body>'+mnSheetHTML(m)+'
+    +'<style>'+mnStileWord()+'</style></head><body>'+mnSheetHTML(m)+'</body></html>';
+  const nome=(m.nome||'menu').replace(/[^\w\s\-àèéìòùÀÈÉÌÒÙ]/g,'').trim().replace(/\s+/g,'_');
+  const blob=new Blob([doc],{type:'application/msword'});
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(blob); a.download=nome+'.doc';
+  document.body.appendChild(a); a.click();
+  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },800);
+  toast('Scaricato — si apre in Word');
+}
+
+/* Invio: il testo del menu, pronto per WhatsApp o mail. */
+function mnTestoPiano(m){
+  let r=[]; r.push((m.nome||'Menù').toUpperCase());
+  if(m.cliente) r.push(m.cliente);
+  r.push('');
+  (m.portate||[]).forEach(function(p){
+    const pt=(p.piatti||[]).filter(Boolean); if(!pt.length) return;
+    r.push((p.titolo||'')+(p.scelta?' (a scelta)':''));
+    pt.forEach(function(d){ r.push('— '+d); });
+    r.push('');
+  });
+  if(m.beverage){ r.push('BEVERAGE'); r.push(m.beverage); }
+  if(m.inclusi) r.push(m.inclusi);
+  if(m.nota){ r.push(''); r.push(m.nota); }
+  if(m.prezzo){ r.push(''); r.push('Prezzo esclusivo: '+mnEuro(m.prezzo)+' Euro');
+                r.push('(il prezzo si intende a persona, IVA inclusa)'); }
+  return r.join('\n');
+}
+async function menuCondividi(){
+  const m=mnLeggiForm(); const t=mnTestoPiano(m);
+  if(navigator.share){
+    try{ await navigator.share({title:m.nome||'Menù Da Nonna', text:t}); return; }catch(e){ if(e&&e.name==='AbortError') return; }
+  }
+  try{ await navigator.clipboard.writeText(t); toast('Menù copiato — incollalo dove vuoi'); }
+  catch(e){ toast('Copia non riuscita'); }
+}
+</script>
+
 <style>
 #kgGate{position:fixed;inset:0;z-index:2147483000;background:#0F5E7F;
   display:flex;align-items:center;justify-content:center;padding:24px;
@@ -1906,42 +1943,5 @@ window.addEventListener('DOMContentLoaded',async function(){
 });
 </script>
 
-</body></html>';
-  const nome=(m.nome||'menu').replace(/[^\w\s\-àèéìòùÀÈÉÌÒÙ]/g,'').trim().replace(/\s+/g,'_');
-  const blob=new Blob([doc],{type:'application/msword'});
-  const a=document.createElement('a');
-  a.href=URL.createObjectURL(blob); a.download=nome+'.doc';
-  document.body.appendChild(a); a.click();
-  setTimeout(function(){ URL.revokeObjectURL(a.href); a.remove(); },800);
-  toast('Scaricato — si apre in Word');
-}
-
-/* Invio: il testo del menu, pronto per WhatsApp o mail. */
-function mnTestoPiano(m){
-  let r=[]; r.push((m.nome||'Menù').toUpperCase());
-  if(m.cliente) r.push(m.cliente);
-  r.push('');
-  (m.portate||[]).forEach(function(p){
-    const pt=(p.piatti||[]).filter(Boolean); if(!pt.length) return;
-    r.push((p.titolo||'')+(p.scelta?' (a scelta)':''));
-    pt.forEach(function(d){ r.push('— '+d); });
-    r.push('');
-  });
-  if(m.beverage){ r.push('BEVERAGE'); r.push(m.beverage); }
-  if(m.inclusi) r.push(m.inclusi);
-  if(m.nota){ r.push(''); r.push(m.nota); }
-  if(m.prezzo){ r.push(''); r.push('Prezzo esclusivo: '+mnEuro(m.prezzo)+' Euro');
-                r.push('(il prezzo si intende a persona, IVA inclusa)'); }
-  return r.join('\n');
-}
-async function menuCondividi(){
-  const m=mnLeggiForm(); const t=mnTestoPiano(m);
-  if(navigator.share){
-    try{ await navigator.share({title:m.nome||'Menù Da Nonna', text:t}); return; }catch(e){ if(e&&e.name==='AbortError') return; }
-  }
-  try{ await navigator.clipboard.writeText(t); toast('Menù copiato — incollalo dove vuoi'); }
-  catch(e){ toast('Copia non riuscita'); }
-}
-</script>
 </body>
 </html>
